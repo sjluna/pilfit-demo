@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PILFIT - 필라테스 대강 매칭 프로토타입" />
+  <title>PILFIT | 대강은 빠르게, 강사 선택은 확실하게</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-nav="home"><span class="brand-mark">P</span><span>PILFIT</span></a>
+      <div class="top-actions">
+    <span class="demo-label">DEMO</span>
+
+    <button class="notification-trigger" data-nav="notifications" aria-label="알림">
+        <span>🔔</span>
+        <b id="notificationCount">0</b>
+    </button>
+        <label class="role-switch">시연 역할
+          <select id="roleSelect" aria-label="시연 역할">
+            <option value="instructor">강사</option>
+            <option value="owner">원장</option>
+          </select>
+        </label>
+      </div>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="주요 메뉴">
+      <button data-nav="home" class="nav-btn active">⌂<span>홈</span></button>
+      <button data-nav="jobs" class="nav-btn">⌕<span>대강 찾기</span></button>
+      <button data-nav="create" class="nav-btn owner-only">＋<span>공고 등록</span></button>
+      <button data-nav="mypage" class="nav-btn">☻<span>마이페이지</span></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
